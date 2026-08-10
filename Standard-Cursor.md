@@ -1,3 +1,4 @@
+# Instructions
 All gestures are dispatched at the tip of the cursor's current location.
 
 | Action              | Mapped buttons                                                                                                              | Notes                                                                                                                                                                                                                                                                 |

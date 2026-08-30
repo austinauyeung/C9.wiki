@@ -10,15 +10,15 @@
   - The standard cursor's last position is saved upon restore.
 
 # Standard Cursor
-- In the standard cursor mode, behavior at the edge of the screen can be set with `C9 > Standard Cursor > Screen Edge Behavior`.
-- In the standard cursor mode, both numpad 5 and D-pad center can be used to initiate a long press and drag. It may be easier to use either the numpad or D-pad to initiate the long press and use the other pad to drag.
-- When using custom icons for the standard cursor, the following should be noted:
+- Behavior at the edge of the screen can be set with `C9 > Standard Cursor > Screen Edge Behavior`.
+- When using the `Standard` or `Swapped` control scheme, both numpad 5 and D-pad center can be used to initiate a long press and drag. It may be easier to use either the numpad or D-pad to initiate the long press and use the other pad to drag.
+- When using custom icons, the following should be noted:
   - The top left of the file corresponds to the cursor's position. A tight crop is recommended.
   - Cursor performance may be impacted by file size and cursor size. If you are experiencing performance issues, try a smaller cursor size and/or compressing the file.
   - Because the file is scaled to fit within a square box, a 1:1 aspect ratio would fit the best, but other aspect ratios can be compensated for by adjusting the cursor size.
 
 # Grid Cursor
-- In the grid cursor mode, quickly navigate to the center of any cell in the current subgrid by pressing that cell's number followed by quick, successive presses of numpad 5.
+- Quickly navigate to the center of any cell in the current subgrid by pressing that cell's number followed by quick, successive presses of numpad 5.
 
 # Typing
 - Enable `C9 > Developer Options > Ignore Numpad` to allow typing while the cursor is activated. This may pair well with `C9 > Standard Cursor > Control Scheme` set to `D-pad` and `C9 > Auto-Hide Cursor Options > Text Fields` disabled.
